@@ -14,7 +14,7 @@ A: "As a student, I want study games that make studying fun."
 
 Broken down into:
 
-	1 points: Given the study set has terms when user clicks game icon then translate study set into format to be read by game creator
+1 point: Given the study set has terms when user clicks game icon then translate study set into format to be read by game creator
 
 2 points: Given terms are in correct format when game icon is clicked then generate and output game with study terms
 
@@ -39,7 +39,7 @@ E: "As a classmate, I want to be able to share my study sets with peers."
 
 F: "As a classmate, I want to be able to upload study sets shared with me." 
 	
-1 points: Given the user has a study set in file form when the user clicks the upload/import button then prompt for the file, and then create a study set from it.
+1 point: Given the user has a study set in file form when the user clicks the upload/import button then prompt for the file, and then create a study set from it.
 
 
 
