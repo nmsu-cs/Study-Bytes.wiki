@@ -35,7 +35,7 @@ D: "As a student, I want customizable study tools that I can tweak to suit my ne
 
 E: "As a classmate, I want to be able to share my study sets with peers." 
 
-	1 points: Given the user has a study set when the user clicks the download/export button then create a copy of the study set in file form.
+1 point: Given the user has a study set when the user clicks the download/export button then create a copy of the study set in file form.
 
 F: "As a classmate, I want to be able to upload study sets shared with me." 
 	
