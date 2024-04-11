@@ -1,4 +1,4 @@
-# Sprint 1 03/21 - 03/28
+# Sprint 1: 03/21 - 03/28
 * Created linked list data structure to hold our terms
 * Created basic JFrame to view cards with test data
 
