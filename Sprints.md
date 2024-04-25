@@ -13,6 +13,8 @@
 * Added functionality for editing card data to Edit Screen GUI
 
 # Sprint 4: 04/11 - 04/18
-* Navigation buttons should be added
+* Navigation buttons added between Edit, Launch, and View Frames
 * Finalize saving to CSV functionality
+
+# Sprint 5: 04/18 - 04/25
 * Clean up GUI
