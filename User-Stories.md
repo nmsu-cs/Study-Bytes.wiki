@@ -1,13 +1,6 @@
-## A: "As a student, I want study games that make studying fun." 
-_Status: Not Implemented_
+## A: "As a student, I want to create, edit, and view study sets."
 
-3 points: Given the study set has terms when interacting with a study set then allow user to play study games
-
-Broken down into:
-
-1 point: Given the study set has terms when user clicks game icon then translate study set into format to be read by game creator
-
-2 points: Given terms are in correct format when game icon is clicked then generate and output game with study terms
+3 points: Given the user can navigate the GUI, allow them to create, modify, and access Deck objects
 
 
 ## B: "As an unmotivated person, I want positive reinforcement to help me form a healthy study habit." 
@@ -38,3 +31,14 @@ _Status: Implemented_
 _Status: Implemented_	
 
 1 point: Given the user has a study set in file form when the user clicks the upload/import button then prompt for the file, and then create a study set from it.
+
+## G: "As a student, I want study games that make studying fun." 
+_Status: Not Implemented_
+
+3 points: Given the study set has terms when interacting with a study set then allow user to play study games
+
+Broken down into:
+
+1 point: Given the study set has terms when user clicks game icon then translate study set into format to be read by game creator
+
+2 points: Given terms are in correct format when game icon is clicked then generate and output game with study terms
