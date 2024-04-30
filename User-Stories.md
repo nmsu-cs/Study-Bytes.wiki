@@ -1,4 +1,5 @@
 ## A: "As a student, I want to create, edit, and view study sets."
+_Status: Implemented_	
 
 3 points: Given the user can navigate the GUI, allow them to create, modify, and access Deck objects
 
