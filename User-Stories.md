@@ -1,4 +1,5 @@
 ## A: "As a student, I want study games that make studying fun." 
+_Status: Not Implemented_
 
 3 points: Given the study set has terms when interacting with a study set then allow user to play study games
 
@@ -6,29 +7,22 @@ Broken down into:
 
 1 point: Given the study set has terms when user clicks game icon then translate study set into format to be read by game creator
 
-Status: Not Implemented
-
 2 points: Given terms are in correct format when game icon is clicked then generate and output game with study terms
-
-Status: Not Implemented
 
 
 ## B: "As an unmotivated person, I want positive reinforcement to help me form a healthy study habit." 
-
-Status: Not Implemented
+_Status: Not Implemented_
 
 2 points: Given the user has at least one set when the user uses a study set then update learning progress / increment streak
 
 
 ## C: "As a consumer, I want to use a tool that is visually pleasing and engaging." 
-
 Status: Not Implemented
 
 2 points: Given the user is able to navigate to settings when the user makes a change in appearance settings then update font/theme.
 
 
 ## D: "As a student, I want customizable study tools that I can tweak to suit my needs."
-
 Status: Not Implemented
 
 2 points: Given the user is able to navigate to settings when the user makes a change in learning/game settings then update learning and game systems.
