@@ -17,26 +17,24 @@ _Status: Not Implemented_
 
 
 ## C: "As a consumer, I want to use a tool that is visually pleasing and engaging." 
-Status: Not Implemented
+_Status: Not Implemented_
 
 2 points: Given the user is able to navigate to settings when the user makes a change in appearance settings then update font/theme.
 
 
 ## D: "As a student, I want customizable study tools that I can tweak to suit my needs."
-Status: Not Implemented
+_Status: Not Implemented_
 
 2 points: Given the user is able to navigate to settings when the user makes a change in learning/game settings then update learning and game systems.
 
 
 ## E: "As a classmate, I want to be able to share my study sets with peers." 
-
-Status: Implemented
+_Status: Implemented_
 
 1 point: Given the user has a study set when the user clicks the download/export button then create a copy of the study set in file form.
 
 
 ## F: "As a classmate, I want to be able to upload study sets shared with me."
+_Status: Implemented_	
 
-Status: Implemented
-	
 1 point: Given the user has a study set in file form when the user clicks the upload/import button then prompt for the file, and then create a study set from it.
