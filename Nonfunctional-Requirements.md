@@ -14,3 +14,5 @@ Since StudyBytes works entirely within the file system, users can expect the app
 * StudyBytes has a mode that only allows users to view/study their created decks. There is a separate, but similar mode for editing that allows users to change the contents of Deck objects or CSV files.
 
 ## Reliability: describe where and to what level your system needs to be reliable.
+
+* Whenever the application is saving changes made to a deck from 
