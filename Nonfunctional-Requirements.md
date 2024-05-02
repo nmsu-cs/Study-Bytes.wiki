@@ -12,5 +12,5 @@
 
 * StudyBytes features 
 
-Reliability: describe where and to what level your system needs to be reliable.
+## Reliability: describe where and to what level your system needs to be reliable.
 
