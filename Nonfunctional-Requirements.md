@@ -8,7 +8,7 @@
 
 ## Performance: describe reasonable user expectations of performance for your product.
 
-## Usability: describe the levels of usability of your system, and relate these to your end user profile. Are there basic and advanced modes or capabilities that need well-separated in your user interface?
+## Usability:
 
 * StudyBytes has a mode that only allows users to view/study their created decks. There is a separate, but similar mode for editing that allows users to change the contents of Deck objects or CSV files.
 
