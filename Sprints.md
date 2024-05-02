@@ -20,6 +20,6 @@
 * Navigation added between Edit, Launch, and View Frames
 * Finalize saving to CSV functionality
 ***
-## Sprint 5
+### Sprint 5
 04/18 - 04/25
 * Cleaned up GUI
