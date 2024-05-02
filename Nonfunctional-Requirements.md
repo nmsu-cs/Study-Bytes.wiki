@@ -1,4 +1,4 @@
-###Hardware and external software requirements:
+### Hardware and external software requirements:
 * Required hardware for StudyBytes includes a monitor, a keyboard, and a mouse. 
 * StudyBytes is an entirely self-sufficient application; it does not require additional software that needs to be downloaded.
 
