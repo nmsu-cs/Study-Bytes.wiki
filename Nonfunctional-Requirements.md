@@ -4,12 +4,11 @@
 
 ## Security:
 * StudyBytes allows users to enter whatever information they would like into a Study Deck and it will be stored in a local CSV file. Though, emails or user information is not at all required for or involved in the use of the product.
-* StudyBytes also does receive network communication as it runs entirely locally.
+* StudyBytes also does not receive network communication as it runs entirely locally.
 
 ## Performance: describe reasonable user expectations of performance for your product.
 
 ## Usability:
-
 * StudyBytes has a mode that only allows users to view/study their created decks. There is a separate, but similar mode for editing that allows users to change the contents of Deck objects or CSV files.
 
 ## Reliability: describe where and to what level your system needs to be reliable.
