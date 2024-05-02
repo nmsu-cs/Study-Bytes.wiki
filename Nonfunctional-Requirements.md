@@ -7,7 +7,8 @@
 * StudyBytes also does not receive network communication as it runs entirely locally.
 
 ## Performance
-* Users can expect little-to-no delay between button clicks in the application. Since StudyBytes works entirely within the file system, users can expect the application to be available and operational at any time their operating system is.
+* Users can expect little-to-no delay between button clicks in the application. 
+Since StudyBytes works entirely within the file system, users can expect the application to be available and operational at any time their operating system is.
 
 ## Usability
 * StudyBytes has a mode that only allows users to view/study their created decks. There is a separate, but similar mode for editing that allows users to change the contents of Deck objects or CSV files.
