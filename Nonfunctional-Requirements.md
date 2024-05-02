@@ -1,5 +1,8 @@
 Hardware and external software requirements: what kind of hardware, operating system, and other software does your product require to run? Be realistic, if your product does not need a high-performance gaming PC, do not say that it does.
 
+* Required hardware for StudyBytes includes a monitor, a keyboard, and a mouse. 
+* StudyBytes is an entirely self-sufficient application when it comes to dependencies. It does not require additional software that needs to be downloaded.
+
 Security: describe what level of security your product needs and describe particular information it might have that is sensitive; describe what kind of potential access points exist in your product that someone might use to hack it (e.g., does it receive network communication?).
 
 Performance: describe reasonable user expectations of performance for your product.
