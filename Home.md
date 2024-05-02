@@ -1,6 +1,6 @@
 # Study Bytes
 Study Bytes is a studying app tailored for college students, drawing inspiration from the platforms like Quizlet and Duolingo. Study Bytes allows users to review course materials and memorize vocabulary with virtual flashcard decks.
-
+***
 ## Wiki Contents
 ### [Problem Statement](https://github.com/nmsu-cs/project-50-diego/wiki/Problem-Statement)
 ### [Nonfunctional Requirements](https://github.com/nmsu-cs/project-50-diego/wiki/Nonfunctional-Requirements)
