@@ -7,4 +7,6 @@ Study Bytes is a studying app tailored for college students, drawing inspiration
 ### Pablo Rojo: projoelp@nmsu.edu
 ### Christian Cabales
 
-[###Nonfunctional Requirements](https://github.com/nmsu-cs/project-50-diego/wiki/Nonfunctional-Requirements)
+1. [Nonfunctional Requirements](https://github.com/nmsu-cs/project-50-diego/wiki/Nonfunctional-Requirements)
+2. [Product Backlog]
+3. [User Stories]
