@@ -17,7 +17,7 @@
 ***
 ### Sprint 4
 04/11 - 04/18
-* Navigation buttons added between Edit, Launch, and View Frames
+* Navigation added between Edit, Launch, and View Frames
 * Finalize saving to CSV functionality
 ***
 ## Sprint 5
