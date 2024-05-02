@@ -22,4 +22,4 @@
 
 # Sprint 5
 04/18 - 04/25
-* Clean up GUI
+* Cleaned up GUI
