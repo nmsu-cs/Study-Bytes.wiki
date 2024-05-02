@@ -15,4 +15,4 @@ Since StudyBytes works entirely within the file system, users can expect the app
 
 ## Reliability: describe where and to what level your system needs to be reliable.
 
-* Whenever the application is saving changes made to a deck from 
+* Whenever the application is saving changes made to a deck to the CSV, it should be done so reliably so the changes are not deleted.
