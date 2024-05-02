@@ -5,7 +5,7 @@
 
 # Sprint 2
 03/28 - 04/04
-* Worked on CSV reading and writing
+* CSV reading and writing added
 * Added Home/Launch Frame
 * Created edit view frame for cards
 
@@ -20,5 +20,6 @@
 * Navigation buttons added between Edit, Launch, and View Frames
 * Finalize saving to CSV functionality
 
-# Sprint 5: 04/18 - 04/25
+# Sprint 5
+04/18 - 04/25
 * Clean up GUI
