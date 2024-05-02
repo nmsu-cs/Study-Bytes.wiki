@@ -10,7 +10,7 @@
 
 ## Usability: describe the levels of usability of your system, and relate these to your end user profile. Are there basic and advanced modes or capabilities that need well-separated in your user interface?
 
-* StudyBytes has a GUI for editing that only allows users to change the contents of Deck objects or CSV files. There is a separate, but similar GUI that only allows users to view/study their created decks
+* StudyBytes has a mode  There is a separate, but similar GUI that only allows users to view/study their created decks
 
 ## Reliability: describe where and to what level your system needs to be reliable.
 
