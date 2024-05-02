@@ -8,5 +8,6 @@ Study Bytes is a studying app tailored for college students, drawing inspiration
 ### Christian Cabales
 
 1. [Nonfunctional Requirements](https://github.com/nmsu-cs/project-50-diego/wiki/Nonfunctional-Requirements)
-2. [Product Backlog]
+2. [Product Backlog](https://github.com/nmsu-cs/project-50-diego/wiki/Product-Backlog)
 3. [User Stories]
+4. Sprints
