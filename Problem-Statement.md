@@ -11,4 +11,4 @@ The value StudyBytes creates for users is by giving them a tool to review whatev
 
 ### Product Core
 
-The thing StudyBytes does better than other products is that it is entirely local. This allows users to study, share, and edit decks without needing to sign up for an account. This also allows users to study without an internet connection.
+The thing StudyBytes does better than other products is that it is entirely local. This allows users to study, share, and edit decks without needing to sign up for an account. This also allows users to study without an internet connection, like on a roadtrip for example.
