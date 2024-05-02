@@ -10,5 +10,5 @@ Study Bytes is a studying app tailored for college students, drawing inspiration
 ## Authors
 * Diego Carrillo (dicarr@nmsu.edu)
 * Diego Lara: (dlara04@nmsu.edu)
-* Pablo Rojo (projoelp@nmsu.edu)
 * Christian Cabales (tianc88@nmsu.edu)
+* Pablo Rojo (projoelp@nmsu.edu)
