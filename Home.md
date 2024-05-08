@@ -8,7 +8,7 @@ Study Bytes is a studying app tailored for college students, drawing inspiration
 * [Software Design](https://github.com/nmsu-cs/project-50-diego/wiki/Software-Design)
 * [Sprints](https://github.com/nmsu-cs/project-50-diego/wiki/Sprints)
 * [User Stories](https://github.com/nmsu-cs/project-50-diego/wiki/User-Stories)
-* [Verification and Validation](https://github.com/nmsu-cs/project-50-diego/wiki#:~:text=Verification%20and%20Validation)
+* [Verification and Validation](https://github.com/nmsu-cs/project-50-diego/wiki/Verification-and-Validation)
 ***
 ### Authors
 * Diego Carrillo (dicarr@nmsu.edu)
